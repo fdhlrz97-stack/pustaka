@@ -1,0 +1,6 @@
+{
+  "name": "Pustaka Aksara",
+  "description": "Perpustakaan pribadi offline dan pembaca novel (e-reader) dengan penerjemah sastra berbasis Gemini untuk mengubah teks MTL menjadi bahasa Indonesia alami.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
